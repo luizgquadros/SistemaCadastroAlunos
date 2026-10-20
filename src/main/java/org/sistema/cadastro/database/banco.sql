@@ -1,6 +1,6 @@
-CREATE DATABASE cadastroo;
+CREATE DATABASE cadastro;
 
-USE cadastroo;
+USE cadastro;
 
 CREATE TABLE aluno (
     id                 INT AUTO_INCREMENT PRIMARY KEY,
