@@ -2,7 +2,7 @@
 
 Aplicação desktop em **Java** com interface gráfica **Swing** e banco de dados **MySQL**, que permite cadastrar, listar, atualizar e excluir alunos — um **CRUD completo** organizado em camadas.
 
-> Projeto desenvolvido na disciplina de **Desenvolvimento de Sistemas**, no **2º ano do Ensino Médio Técnico** da **Etec Uirapuru**.
+> Atividade desenvolvida na disciplina de **Desenvolvimento de Sistemas**, no **2º ano do Ensino Médio Técnico** da **Etec Uirapuru**.
 
 ---
 
@@ -98,39 +98,6 @@ Tabela `aluno`:
 
 ---
 
-## Como executar
-
-### Pré-requisitos
-- JDK 17 ou superior
-- MySQL rodando em `localhost:3306`
-- Maven (ou uma IDE com suporte a Maven, como o IntelliJ)
-
-### Passo a passo
-
-1. **Clone o repositório**
-   ```bash
-   git clone https://github.com/luizgquadros/SistemaCadastroAlunos.git
-   cd SistemaCadastroAlunos
-   ```
-
-2. **Crie o banco** executando o script `src/main/java/org/sistema/cadastro/database/banco.sql` no MySQL (Workbench, terminal ou VS Code).
-
-   > O script cria o banco com o nome `cadastroo`, mas a classe `Conexao.java` se conecta a `cadastro`. Deixe os dois nomes iguais antes de rodar.
-
-3. **Confira as credenciais** em `Conexao.java` (por padrão, usuário `root` e senha vazia):
-   ```java
-   String url = "jdbc:mysql://localhost:3306/cadastro";
-   String user = "root";
-   String password = "";
-   ```
-
-4. **Execute** a classe `JanelaPrincipal` pela IDE, ou pelo terminal:
-   ```bash
-   mvn compile exec:java -Dexec.mainClass="org.sistema.cadastro.view.JanelaPrincipal"
-   ```
-
----
-
 ## O que foi aprendido
 
 - Criação de interfaces gráficas com **Java Swing** e tratamento de eventos com **lambdas**.
@@ -142,4 +109,4 @@ Tabela `aluno`:
 
 ## Autor
 
-**Luiz Quadros** — [@luizgquadros](https://github.com/luizgquadros)
+Luiz Quadros - https://github.com/luizgquadros
